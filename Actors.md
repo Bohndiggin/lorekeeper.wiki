@@ -43,69 +43,64 @@ FOREIGN KEY (sub_race_id) REFERENCES sub_race(id)
 
 **_Let's break it down one element at a time:_**
 
-### id
+## id
 As any ID in PostgreSQL, this one is auto generated.
-### first_name
+## first_name
 First Name of the Actor
-#### Note: first_name will be used for Proper Name (shortened version)
-### middle_name
+### Note: first_name will be used for Proper Name (shortened version)
+## middle_name
 Middle Name of the Actor (can be blank)
-### last_name
+## last_name
 Last Name of the Actor
-### title
+## title
 Things like Dr., Arch Mage, that kind of thing.
-### actor_age
+## actor_age
 How old the Actor is.
-### class_id
+## class_id
 ID (as int) of class found in the class list.
-### actor_level
+## actor_level
 INT of the character's level overall.
-### background_id
+## background_id
 ID (as int) of Background found in the Backgrounds table
-### job
+## job
 What job does this Actor do? Are they homeless? A Blacksmith?
-### actor_role
+## actor_role
 Why is this character in your story? Are they a villian? Sidekick?
-### race_id
+## race_id
 ID (as int) of the characters Race found in race table
-### sub_race_id
+## sub_race_id
 ID (as int) of a sub race (if any)
-### alignment
+## alignment
 2 letter code to represent alignment and disposition.
-
 CG NG LG
 
 CN NN LN
 
 CE NE LE
 
-### strength
+## strength
 Int (typically out of 20) to represent Actor's Strength. (10=Default)
-### dexterity
+## dexterity
 Int (typically out of 20) to represent Actor's Dexterity (10=Default)
-### constitution
+## constitution
 Int (typically out of 20) to represent Actor's Constitution (10=Default)
-### intelligence
+## intelligence
 Int (typically out of 20) to represent Actor's Intelligence (10=Default)
-### wisdom
+## wisdom
 Int (typically out of 20) to represent Actor's Wisdom (10=Default)
-### charisma
+## charisma
 Int (typically out of 20) to represent Actor's Charisma (10=Default)
-### ideal
+## ideal
 A text description of what ideals the Actor strives for. Kindness, Equality, Power, that sort of thing.
-### bond
+## bond
 A text description of something that the Actor cares a great deal for. Person, place, Thing, w/e.
-### flaw
+## flaw
 A text description of a specific flaw the Actor has. Something that usually can be exploited.
-### appearance
+## appearance
 A text description of what the Actor looks like. As long as needed.
-### strengths
+## strengths
 A text description of what the Actor is good at. As long as needed.
-### weaknesses
+## weaknesses
 A text description of what the Actor struggles with. What they are bad at. As long as needed.
-### notes
+## notes
 A place for any additional notes not covered previously.
-
-
-Lorekeeper is primarally a DND tool at the moment so some of the traits tracked are specific to DND.
-
